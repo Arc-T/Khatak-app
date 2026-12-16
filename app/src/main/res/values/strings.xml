@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Khatak Viewer</string>
+    <string name="brand_title_fa">استودیو معماری خطاک</string>
+    <string name="gallery_title_fa">گالری تور های خطاک</string>
+    <string name="website_domain">khatak.ir</string>
+    <string name="website_url">https://khatak.ir</string>
+    <string name="nav_packages">فضاها</string>
+    <string name="nav_engine">تنظیمات</string>
+    <string name="import_space_cta">افزودن فضای جدید</string>
+    <string name="filter_all">همه</string>
+    <string name="filter_pano">تور ۳۶۰°</string>
+    <string name="filter_model_3d">فضای سه‌بعدی</string>
+    <string name="filter_imported">افزوده‌شده</string>
+    <string name="open_viewer">مشاهده</string>
+    <string name="delete_package">حذف</string>
+    <string name="render_mode_shaded">نمای کامل</string>
+    <string name="render_mode_wireframe">خطوط</string>
+    <string name="render_mode_xray">شفاف</string>
+    <string name="render_mode_pano">نمای ۳۶۰°</string>
+    <string name="toggle_gyro">حسگر حرکت</string>
+    <string name="toggle_autorotate">چرخش خودکار</string>
+    <string name="reset_camera">بازنشانی</string>
+    <string name="back_cd">بازگشت</string>
+    <string name="logo_cd">لوگوی استودیو معماری خطاک</string>
+</resources>

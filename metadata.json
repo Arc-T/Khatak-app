@@ -1,0 +1,6 @@
+{
+  "name": "Khatak Viewer",
+  "description": "استودیو معماری خطاک - نمایشگر آفلاین فضاهای سه‌بعدی و تورهای ۳۶۰ درجه (khatak.ir)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
